@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "description": "Tool that creates animated CSS transitions.",
   "type": "module",
-  "packageManager": "pnpm@11.21.0",
+  "packageManager": "pnpm@12.16.1",
   "scripts": {
     "dev": "echo 'Local:         http://localhost:3004/morphin' && next dev -p 3004",
     "build": "next build",
@@ -21,19 +21,19 @@
     "animation",
     "img2css"
   ],
-  "author": "Javier Bórquez <hi@javier.xyz> (http://github.com/javierbyte)",
+  "author": "Javier B\u00f3rquez <hi@javier.xyz> (http://github.com/javierbyte)",
   "license": "BSD-3-Clause",
   "bugs": {
     "url": "https://github.com/javierbyte/morphin/issues"
   },
   "homepage": "https://javier.xyz/morphin",
   "dependencies": {
-    "@next/third-parties": "^16.3.2",
+    "@next/third-parties": "^16.4.3",
     "canvas-image-utils": "^2.5.0",
-    "jbx": "^2.15.0",
+    "jbx": "^2.16.1",
     "lodash": "^4.18.1",
-    "next": "^16.3.2",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "next": "^16.4.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }
